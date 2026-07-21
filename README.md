@@ -1,4 +1,6 @@
-# ![Robot Survival: Solar Mission](logo.png)
+<p align="center">
+  <img src="logo.png" alt="Robot Survival: Solar Mission" width="256">
+</p>
 
 # Robot Survival: Solar Mission
 
@@ -9,7 +11,7 @@ https://apps.apple.com/us/app/id6791991400
 
 ---
 
-![Robot Survival: Solar Mission](gioithieu.png)
+![Robot Survival: Solar Mission](gioithieu.jpg)
 
 ## ▶ One Million Years Ago
 
